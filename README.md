@@ -1,2 +1,1 @@
-# plantcareguy
-ML final project
+Final Project
